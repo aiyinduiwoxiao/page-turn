@@ -90,3 +90,5 @@ Copyright (C) 2026 刘俊彦（字镇朴）
 本项目以 GNU Affero General Public License v3.0 或更高版本（`AGPL-3.0-or-later`）发布，完整条款见 [LICENSE](LICENSE)。
 
 本项目是独立的通用浏览器用户脚本，与 DeepSeek Harness（DSH）官方无关。
+
+<a href="https://github.com/deepseek-ai/deepseek-harness"><img src="assets/dsh-badge.png" alt="powered by dsh" width="121" height="20"></a>
