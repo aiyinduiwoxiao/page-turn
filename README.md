@@ -3,8 +3,15 @@
 Copyright (C) 2026 刘俊彦（字镇朴）  
 许可：GNU Affero General Public License v3.0 或更高版本（AGPL-3.0-or-later），完整条款见 [LICENSE](LICENSE)。
 
+仓库：<https://gitee.com/ljyzp/page-turn>
+
 一个通用的浏览器用户脚本：按住鼠标右键再推滚轮，在页面的几个“段”之间上下跳转。
 默认从上到下依次识别：**页面顶部 → 视频 → 评论区 → 页底**；页面上没有视频或评论区时会自动跳过。
+
+## 相关项目
+
+- [DSH Turn](https://gitee.com/ljyzp/dsh-turn)（[GitHub](https://github.com/aiyinduiwoxiao/dsh-turn)）：给 DeepSeek Harness Web 用的客户端插件，用同样的“按住右键 + 滚轮”手势按对话轮前进 / 后退，并提供半步停靠、正文逐页速览、轮次目录和目标电梯。只作用于 DSH 对话，本脚本则面向任意网页。
+- 两者不会同时响应手势：检测到 DSH Turn（`window.__DSH_TURN__`）时，本脚本会自动停用；在 DSH 页面里请使用 DSH Turn。
 
 ## 安装
 
