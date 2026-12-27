@@ -3,7 +3,7 @@
 Copyright (C) 2026 刘俊彦（字镇朴）  
 许可：GNU Affero General Public License v3.0 或更高版本（AGPL-3.0-or-later），完整条款见 [LICENSE](LICENSE)。
 
-仓库：<https://gitee.com/ljyzp/page-turn>
+仓库：<https://gitee.com/ljyzp/page-turn> · <https://github.com/aiyinduiwoxiao/page-turn>
 
 一个通用的浏览器用户脚本：按住鼠标右键再推滚轮，在页面的几个“段”之间上下跳转。
 默认从上到下依次识别：**页面顶部 → 视频 → 评论区 → 页底**；页面上没有视频或评论区时会自动跳过。
